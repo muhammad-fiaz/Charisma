@@ -30,7 +30,6 @@ share/python-wheels/
 MANIFEST
 
 # Virtual Environments
-.env
 .venv
 env/
 venv/
@@ -42,7 +41,6 @@ venv.bak/
 .idea/
 
 # VS Code
-.vscode/
 *.code-workspace
 
 # Jupyter Notebook
@@ -96,3 +94,5 @@ runs/
 wandb/
 unsloth_compiled_cache
 .gradio
+config.bat
+node_modules
