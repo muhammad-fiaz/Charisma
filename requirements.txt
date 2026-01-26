@@ -512,9 +512,9 @@ ffmpy==0.6.4 ; sys_platform != 'darwin' \
     --hash=sha256:21fbf9cd3116279e0629e0f2bf5892306b3336d588165c8db1b5f6361118d811 \
     --hash=sha256:9533ad21f878b609ab1a5235668f5c514cb0953361e266e34d33614c3f6712d1
     # via gradio
-filelock==3.20.0 ; sys_platform != 'darwin' \
-    --hash=sha256:339b4732ffda5cd79b13f4e2711a31b0365ce445d95d243bb996273d072546a2 \
-    --hash=sha256:711e943b4ec6be42e1d4e6690b48dc175c822967466bb31c0c293f34334c13f4
+filelock==3.20.3 ; sys_platform != 'darwin' \
+    --hash=sha256:18c57ee915c7ec61cff0ecf7f0f869936c7c30191bb0cf406f1341778d0834e1 \
+    --hash=sha256:4b0dda527ee31078689fc205ec4f1c1bf7d56cf88b6dc9426c4f230e46c2dce1
     # via
     #   datasets
     #   diffusers
