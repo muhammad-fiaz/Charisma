@@ -664,9 +664,9 @@ fsspec[http]==2025.9.0 ; sys_platform != 'darwin' \
     #   gradio-client
     #   huggingface-hub
     #   torch
-gradio==5.49.1 ; sys_platform != 'darwin' \
-    --hash=sha256:1b19369387801a26a6ba7fd2f74d46c5b0e2ac9ddef14f24ddc0d11fb19421b7 \
-    --hash=sha256:c06faa324ae06c3892c8b4b4e73c706c4520d380f6b9e52a3c02dc53a7627ba9
+gradio==6.7.0 ; sys_platform != 'darwin' \
+    --hash=sha256:940076fac276454926e663059b6d43fd2d9eeea4a56bf4231d0215d6a851882c \
+    --hash=sha256:a0a7e911571f00163a35a0d9b6811a444f7bf4c95cfd294eb506a3c054e9fa66
     # via charisma (pyproject.toml)
 gradio-client==1.13.3 ; sys_platform != 'darwin' \
     --hash=sha256:3f63e4d33a2899c1a12b10fe3cf77b82a6919ff1a1fb6391f6aa225811aa390c \
