@@ -4,6 +4,10 @@ import argparse
 import sys
 from pathlib import Path
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+
 try:
     from rich.console import Console
 except ImportError as e:
