@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧠 Charisma - Clone Yourself
+# Charisma - Clone Yourself
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: AGPL](https://img.shields.io/badge/License-AGPL-yellow.svg)](https://opensource.org/licenses/AGPL-3.0)
@@ -11,27 +11,27 @@
 [![Pull Requests](https://img.shields.io/github/issues-pr/muhammad-fiaz/Charisma?color=green)](https://github.com/muhammad-fiaz/Charisma/pulls)
 [![License](https://img.shields.io/github/license/muhammad-fiaz/Charisma?color=lightgrey)](https://github.com/muhammad-fiaz/Charisma/blob/main/LICENSE)
 <a href="https://colab.research.google.com/github/muhammad-fiaz/Charisma/blob/main/cookbook/charisma_colab.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 </div>
 
-
 **Clone your memory and personality using AI** - A fully local application that fine-tunes large language models on your personal memories from Notion to create an AI representation of yourself.
 
-## ✨ Features
+## Features
 
-- 🔗 **Notion Integration** - Browser-based API key authentication to fetch all your notes
-- 🎯 **Personalized Training** - Uses your personal details (name, age, location, hobbies, etc.) to create context
-- 🚀 **Powered by Unsloth** - 2x faster fine-tuning with 60% less memory usage
-- 💡 **LoRA & Full Fine-tuning** - Choose between fast LoRA fine-tuning or comprehensive full fine-tuning
-- 🎨 **Beautiful UI** - Clean Gradio interface with tabs for training, settings, and logs
-- 🔒 **100% Private** - All processing happens locally. NO data is collected on our servers
-- 📤 **HuggingFace Integration** - Push your trained models directly to HuggingFace Hub
-- ⚙️ **Fully Configurable** - All settings stored in `charisma.toml` and editable via UI
-- 📊 **Real-time Console** - Live training logs displayed directly in the UI
+- **Notion Integration** - Browser-based API key authentication to fetch all your notes
+- **Personalized Training** - Uses your personal details (name, age, location, hobbies, etc.) to create context
+- **Powered by Unsloth** - 2x faster fine-tuning with 60% less memory usage
+- **LoRA & Full Fine-tuning** - Choose between fast LoRA fine-tuning or comprehensive full fine-tuning
+- **Beautiful UI** - Clean Gradio interface with tabs for training, settings, and logs
+- **100% Private** - All processing happens locally. NO data is collected on our servers
+- **HuggingFace Integration** - Push your trained models directly to HuggingFace Hub
+- **Fully Configurable** - All settings stored in `charisma.toml` and editable via UI
+- **Real-time Console** - Live training logs displayed directly in the UI
 
-## ⚠️ Important Notices
+## Important Notices
 
-### 📏 Model Size Matters
+### Model Size Matters
 
 > **Larger models produce better, more coherent responses!**
 
@@ -47,38 +47,38 @@ Large:  unsloth/Llama-3.1-8B (best quality)
 Huge:   unsloth/Llama-3.3-70B (requires powerful GPU)
 ```
 
-### 🎨 Full Customization Available
+### Full Customization Available
 
 **If your AI clone doesn't respond the way you expect:**
 
 1. **Adjust Training Parameters** in Settings tab:
-   - Learning rate (higher = faster learning, but less stable)
-   - Number of epochs (more = better learning, but risk overfitting)
-   - Max steps (increase for more training iterations)
-   - LoRA rank (higher = more capacity to learn)
+ - Learning rate (higher = faster learning, but less stable)
+ - Number of epochs (more = better learning, but risk overfitting)
+ - Max steps (increase for more training iterations)
+ - LoRA rank (higher = more capacity to learn)
 
 2. **Customize System Prompt** in Settings → Prompt Configuration:
-   - Define exactly how your AI should behave
-   - Use placeholders: `{name}`, `{age}`, `{gender}`, `{location}`, etc.
-   - Click "🔄 Refresh Config" to reload from `charisma.toml`
+ - Define exactly how your AI should behave
+ - Use placeholders: `{name}`, `{age}`, `{gender}`, `{location}`, etc.
+ - Click " Refresh Config" to reload from `charisma.toml`
 
 3. **Adjust Inference Settings** in Inference tab:
-   - **Temperature** (1.0 recommended for Gemma-3): Higher = more creative
-   - **Top P** (0.95 recommended): Controls randomness
-   - **Top K** (64 recommended): Limits token choices
-   - **Max Tokens**: Control response length
+ - **Temperature** (1.0 recommended for Gemma-3): Higher = more creative
+ - **Top P** (0.95 recommended): Controls randomness
+ - **Top K** (64 recommended): Limits token choices
+ - **Max Tokens**: Control response length
 
 4. **Use Better Training Data**:
-   - Add more detailed, conversational memories to Notion
-   - Format as Q&A pairs for better results
-   - Use the "🔄 Refresh Memories" button to reload cached data
+ - Add more detailed, conversational memories to Notion
+ - Format as Q&A pairs for better results
+ - Use the " Refresh Memories" button to reload cached data
 
 5. **Edit `charisma.toml` Directly**:
-   - All settings are in one file for easy tweaking
-   - Use "🔄 Refresh Config" button to reload after manual edits
-   - No need to restart the application!
+ - All settings are in one file for easy tweaking
+ - Use " Refresh Config" button to reload after manual edits
+ - No need to restart the application!
 
-### 🔍 Training Tips
+### Training Tips
 
 **For Best Results:**
 - Use at least 10-20 diverse memories for training
@@ -87,19 +87,19 @@ Huge:   unsloth/Llama-3.3-70B (requires powerful GPU)
 - Monitor training loss - it should decrease over time
 - Try different models - bigger isn't always better for your use case!
 
-## 🔒 Privacy Notice
+## Privacy Notice
 
 **IMPORTANT:** Charisma is designed with privacy as the top priority:
 
-- ✅ All data processing happens **locally on your machine**
-- ✅ Your Notion data **never leaves your computer**
-- ✅ Personal information is **only used for training**
-- ✅ **No telemetry**, no analytics, no data collection
-- ✅ You control where your models are saved
+- All data processing happens **locally on your machine**
+- Your Notion data **never leaves your computer**
+- Personal information is **only used for training**
+- **No telemetry**, no analytics, no data collection
+- You control where your models are saved
 
 See [NOTICE.md](NOTICE.md) for complete privacy details.
 
-## 📋 Requirements
+## Requirements
 
 - **Python:** 3.10 or higher
 - **CUDA:** NVIDIA GPU with CUDA support (recommended)
@@ -107,7 +107,7 @@ See [NOTICE.md](NOTICE.md) for complete privacy details.
 - **VRAM:** 4GB+ for default model, varies by model size
 - **Storage:** 10GB+ free space
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 ### Option 1: Install Charisma Locally
 
@@ -128,8 +128,7 @@ uv run launch.py
 
 <a href="https://colab.research.google.com/github/muhammad-fiaz/Charisma/blob/main/cookbook/charisma_colab.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
 
-**🚀 Quick Start:** Click the badge above to open Charisma in Google Colab and start creating your AI clone immediately!
-
+** Quick Start:** Click the badge above to open Charisma in Google Colab and start creating your AI clone immediately!
 
 ### 2. Create Notion Integration (Internal - API Key)
 
@@ -140,47 +139,47 @@ Charisma uses **Internal Integration** for secure, private access to your Notion
 2. **Login to your Notion account** if not already logged in
 3. Click **"+ New integration"**
 4. Fill in the details:
-   - **Name:** `Charisma` (or any name you prefer)
-   - **Associated workspace:** Select your workspace/organization
+ - **Name:** `Charisma` (or any name you prefer)
+ - **Associated workspace:** Select your workspace/organization
 5. Under **"Integration type"**, select **"Internal"**
-   - ℹ️ This keeps your integration private - only you can use it
+ - ℹ This keeps your integration private - only you can use it
 6. Click **"Submit"** to create the integration
 
 #### **Step 2: Configure Integration (Configuration Tab)**
 1. You'll land on the **Configuration** tab after creating the integration
 2. Under **"Capabilities"**, make sure these are enabled:
-   - ✅ **Read content** (REQUIRED - enable this!)
-   - ✅ **Read comments** (optional)
-   - ✅ **No user information** (recommended for privacy)
+ - **Read content** (REQUIRED - enable this!)
+ - **Read comments** (optional)
+ - **No user information** (recommended for privacy)
 3. Copy your **Internal Integration Secret** (looks like: `secret_xxxxxxxxxxxxx`)
-   - Save this securely - you'll paste it in Charisma Settings
+ - Save this securely - you'll paste it in Charisma Settings
 
 #### **Step 3: Grant Access to Your Pages (Access Tab)**
 1. Click on the **"Access"** tab at the top
 2. Here you'll see which Notion pages/databases your integration can access
 3. **Important:** You must manually allow access to your memory pages:
-   
-   **Method A (Recommended) - Share Individual Pages:**
-   - Open each memory page in Notion
-   - Click `•••` (three dots) at the top right
-   - Select **"Add connections"**
-   - Find and select your **Charisma** integration
-   - Click **"Confirm"**
-   - Repeat for ALL your memory pages
-   
-   **Method B - Share Parent Folder:**
-   - Share the parent folder/database containing all memories
-   - All child pages automatically get access
-   - Easier if you have many pages
+
+ **Method A (Recommended) - Share Individual Pages:**
+ - Open each memory page in Notion
+ - Click `•••` (three dots) at the top right
+ - Select **"Add connections"**
+ - Find and select your **Charisma** integration
+ - Click **"Confirm"**
+ - Repeat for ALL your memory pages
+
+ **Method B - Share Parent Folder:**
+ - Share the parent folder/database containing all memories
+ - All child pages automatically get access
+ - Easier if you have many pages
 
 4. **Select ALL your memory pages** from your organization/workspace
 5. Verify in the Access tab that all pages are listed
 
 #### **Step 4: Verify Permissions**
 Make sure you've granted access to:
-- ✅ All daily memory pages (e.g., "Mem 30-10-2025", "Mem 29-10-2025", etc.)
-- ✅ Any databases containing memories  
-- ✅ Your workspace/organization if using private workspace
+- All daily memory pages (e.g., "Mem 30-10-2025", "Mem 29-10-2025", etc.)
+- Any databases containing memories
+- Your workspace/organization if using private workspace
 
 ### 3. Get HuggingFace Token
 
@@ -207,20 +206,20 @@ Some models require authentication to download. Create a free token:
 **Memory Page Structure:**
 - Each daily memory should be a **separate page** in Notion
 - Use clear, date-based naming (any format works):
-  - ✅ `Mem 30-10-2025`
-  - ✅ `October 30, 2025 - Daily Journal`
-  - ✅ `2025-10-30 Memories`
-  - ✅ Any descriptive name you prefer
+ - `Mem 30-10-2025`
+ - `October 30, 2025 - Daily Journal`
+ - `2025-10-30 Memories`
+ - Any descriptive name you prefer
 - **Do NOT** put all memories in one giant page - this confuses the AI
 
 **Recommended Setup:**
 ```
-📁 My Workspace (Private recommended)
-  ├─ 📄 Mem 30-10-2025
-  ├─ 📄 Mem 29-10-2025
-  ├─ 📄 Mem 28-10-2025
-  ├─ 📄 Mem 27-10-2025
-  └─ ... (one page per day/memory)
+ My Workspace (Private recommended)
+ ├─ Mem 30-10-2025
+ ├─ Mem 29-10-2025
+ ├─ Mem 28-10-2025
+ ├─ Mem 27-10-2025
+ └─ ... (one page per day/memory)
 ```
 
 **Tips:**
@@ -229,7 +228,7 @@ Some models require authentication to download. Create a free token:
 - Include thoughts, experiences, opinions, and daily events
 - More memories = better AI clone quality (recommend at least 10-20 pages)
 
-## 🎮 Usage
+## Usage
 
 ### Launch the Application
 
@@ -251,23 +250,23 @@ The UI will open in your browser at **http://127.0.0.1:7860**
 
 ### Step-by-Step Guide
 
-#### **1. Configure Settings (⚙️ Settings Tab)**
+#### **1. Configure Settings ( Settings Tab)**
 
-#### **1. Configure Settings (⚙️ Settings Tab)**
+#### **1. Configure Settings ( Settings Tab)**
 
 1. Navigate to the **Settings** tab
 2. Under **"Notion API Key"**:
-   - Paste your **Internal Integration Secret** (from Step 2 above)
-   - Format: `secret_xxxxxxxxxxxxx`
+ - Paste your **Internal Integration Secret** (from Step 2 above)
+ - Format: `secret_xxxxxxxxxxxxx`
 3. (Optional) Add your **HuggingFace Token**
-   - Format: `hf_xxxxxxxxxxxxx`
+ - Format: `hf_xxxxxxxxxxxxx`
 4. Adjust training parameters if needed (defaults work great):
-   - Max steps: 100
-   - Learning rate: 2e-4
-   - Batch size: 2
-5. Click **"💾 Save All Settings"**
+ - Max steps: 100
+ - Learning rate: 2e-4
+ - Batch size: 2
+5. Click **" Save All Settings"**
 
-#### **2. Create Your AI Clone (🎯 Main Tab)**
+#### **2. Create Your AI Clone ( Main Tab)**
 
 **Enter Personal Information:**
 - **Name:** Your full name
@@ -278,53 +277,53 @@ The UI will open in your browser at **http://127.0.0.1:7860**
 - **Favorites:** Your favorite things (e.g., "Pizza, Sci-fi movies, Python")
 
 **Connect to Notion:**
-1. Click **"🔗 Connect to Notion"**
+1. Click **" Connect to Notion"**
 2. Connection happens automatically using your API key
 3. You'll see a success message with your workspace info:
-   ```
-   ✅ Connected to Notion
-   
-   Workspace: Your Workspace Name
-   Pages: 25
-   ```
+ ```
+ Connected to Notion
+
+ Workspace: Your Workspace Name
+ Pages: 25
+ ```
 4. **Important:** Only pages you shared with the integration (in Step 3 above) will be visible
 5. If you see "0 pages", make sure you've shared your memory pages with the Charisma integration
 
 **Select Memories:**
 - All accessible memory pages are listed with checkboxes
-   - By default, all are selected
-   - Uncheck any pages you don't want to include in training
-   - **Tip:** Include at least 10-20 memory pages for best results
+ - By default, all are selected
+ - Uncheck any pages you don't want to include in training
+ - **Tip:** Include at least 10-20 memory pages for best results
 
 **Choose Model & Configure Training:**
 - **Model Selection:**
-  - Default: `unsloth/gemma-3-270m-it` (270M params, ~4GB VRAM)
-  - Or choose from 10+ pre-configured models
-  - Or enter any HuggingFace model ID
+ - Default: `unsloth/gemma-3-270m-it` (270M params, ~4GB VRAM)
+ - Or choose from 10+ pre-configured models
+ - Or enter any HuggingFace model ID
 - **Training Mode:**
-  - ✅ **LoRA Fine-tune** - Fast, efficient (recommended)
-  - ⬜ **Full Fine-tune** - Thorough but slower
-- **Output Model Name:** 
-  - Enter a name for your model (e.g., `my-memory-clone`)
+ - **LoRA Fine-tune** - Fast, efficient (recommended)
+ - **Full Fine-tune** - Thorough but slower
+- **Output Model Name:**
+ - Enter a name for your model (e.g., `my-memory-clone`)
 
 **Generate Your Clone:**
-1. Click **"✨ Generate AI Clone"**
+1. Click **" Generate AI Clone"**
 2. Watch real-time training progress in the **console output** below
 3. Training logs show:
-   - Data processing steps
-   - Model loading progress
-   - Training metrics (loss, learning rate)
-   - Completion status
+ - Data processing steps
+ - Model loading progress
+ - Training metrics (loss, learning rate)
+ - Completion status
 4. Wait for completion (typically 5-30 minutes depending on model size)
 
-#### **3. Monitor Training (📋 Logs Tab)**
+#### **3. Monitor Training ( Logs Tab)**
 
 - View detailed training logs
 - Select different log files from the dropdown
 - Monitor progress and debug any issues
 - Logs are automatically saved to the `logs/` directory
 
-## 🎯 Available Models
+## Available Models
 
 | Model | Parameters | VRAM | Description |
 |-------|-----------|------|-------------|
@@ -341,7 +340,7 @@ The UI will open in your browser at **http://127.0.0.1:7860**
 
 You can also use **any custom model** from HuggingFace!
 
-## ⚙️ Configuration
+## Configuration
 
 All settings are stored in `charisma.toml` (created automatically):
 
@@ -376,7 +375,7 @@ private = true
 
 Edit these values in the **Settings tab** or directly in the file.
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 charisma/
@@ -410,7 +409,7 @@ charisma/
 └── README.md                  # This file
 ```
 
-## 🛠️ Development
+## Development
 
 ### Running from Source
 
@@ -431,14 +430,14 @@ python -m charisma.main
 charisma --help
 
 Options:
-  --live              Create public URL (for Colab)
-  --port PORT         Port number (default: 7860)
-  --config PATH       Config file path (default: charisma.toml)
-  --server-name IP    Server IP (default: 127.0.0.1)
-  --debug             Enable debug mode
+ --live Create public URL (for Colab)
+ --port PORT Port number (default: 7860)
+ --config PATH Config file path (default: charisma.toml)
+ --server-name IP Server IP (default: 127.0.0.1)
+ --debug Enable debug mode
 ```
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### "CUDA out of memory" error
 - Use a smaller model (e.g., `unsloth/Llama-3.2-1B-Instruct`)
@@ -449,7 +448,7 @@ Options:
 ### "Notion connection failed"
 - Verify your API token in Settings
 - Ensure you've shared pages with your Notion integration
-- Test connection using the "🧪 Test" button
+- Test connection using the " Test" button
 
 ### Training is slow
 - LoRA fine-tuning is much faster than full fine-tuning
@@ -462,7 +461,7 @@ Options:
 - Ensure the integration has read permissions
 - Refresh the connection
 
-## 📚 How It Works
+## How It Works
 
 1. **Data Collection:** Fetches your notes from Notion via the Notion API
 2. **Data Processing:** Converts memories into conversation format with your personal context
@@ -478,7 +477,7 @@ User: Tell me about [date/topic]
 Assistant: [Your memory content]
 ```
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
@@ -488,24 +487,24 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
+## License
 
 This project is licensed under the AGPL License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **[Unsloth](https://github.com/unslothai/unsloth)** - For 2x faster and more memory-efficient LLM fine-tuning
 - **[Gradio](https://www.gradio.app/)** - For the amazing UI framework
 - **[HuggingFace](https://huggingface.co/)** - For transformers and model hosting
 - **[Notion](https://www.notion.so/)** - For the API that makes memory collection possible
 
-## 📧 Contact
+## Contact
 
 **Muhammad Fiaz**
 - Email: contact@muhammadfiaz.com
 - GitHub: [@muhammad-fiaz](https://github.com/muhammad-fiaz)
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This tool is for personal use or educational purposes only. By using Charisma:
 - You are responsible for your Notion data and API usage
@@ -515,4 +514,6 @@ This tool is for personal use or educational purposes only. By using Charisma:
 
 ---
 
+## Support
 
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
