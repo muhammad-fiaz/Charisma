@@ -2385,9 +2385,9 @@ tqdm==4.67.1 ; sys_platform != 'darwin' \
     #   peft
     #   transformers
     #   unsloth-zoo
-transformers==4.57.1 ; sys_platform != 'darwin' \
-    --hash=sha256:b10d05da8fa67dc41644dbbf9bc45a44cb86ae33da6f9295f5fbf5b7890bd267 \
-    --hash=sha256:f06c837959196c75039809636cd964b959f6604b75b8eeec6fdfc0440b89cc55
+transformers==5.25.0 ; sys_platform != 'darwin' \
+    --hash=sha256:8ca7a96cc329e5a053c9e770711e73d7bd9d77240ff62049fca6d253965cda52 \
+    --hash=sha256:9120226c6bf170d69abc3029036799bb5d48e552f7127646a529a5c9309812e2
     # via
     #   charisma (pyproject.toml)
     #   peft
