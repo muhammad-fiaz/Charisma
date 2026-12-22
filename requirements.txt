@@ -2487,9 +2487,9 @@ unsloth-zoo==2025.10.13 ; sys_platform != 'darwin' \
     --hash=sha256:1f68f4407bbd5439206ad0c87e4c1031030a755848b93be7a398bb28060f1521 \
     --hash=sha256:b496ff9f4da672dfb199ef820d645ff3dc492daabb2b3b284a2ed4377afd860f
     # via charisma (pyproject.toml)
-urllib3==2.5.0 ; sys_platform != 'darwin' \
-    --hash=sha256:3fc47733c7e419d4bc3f6b3dc2b4f890bb743906a30d56ba4a5bfa4bbff92760 \
-    --hash=sha256:e6b01673c0fa6a13e374b50871808eb3bf7046c4b125b216f6bf1cc604cff0dc
+urllib3==2.8.0 ; sys_platform != 'darwin' \
+    --hash=sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3 \
+    --hash=sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63
     # via requests
 uvicorn==0.38.0 ; sys_platform != 'darwin' \
     --hash=sha256:48c0afd214ceb59340075b4a052ea1ee91c16fbc2a9b1469cca0e54566977b02 \
