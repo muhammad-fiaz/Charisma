@@ -19,7 +19,7 @@ classifiers = [
 ]
 dependencies = [
   "logly>=0.1.6",
-  "requests>=2.32",
+  "requests>=2.33.0",
   "regex>=2024.11",
   "gradio>=5.12",
   "gradio-client>=1.5.4",
