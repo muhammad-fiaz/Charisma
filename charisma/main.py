@@ -4,10 +4,6 @@ import argparse
 import sys
 from pathlib import Path
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-
 try:
     from rich.console import Console
 except ImportError as e:
@@ -26,7 +22,6 @@ setup_logger()
 logger = get_logger()
 # Configure console for Windows compatibility - use ASCII characters only
 console = Console(legacy_windows=False, force_terminal=True, no_color=False)
-
 
 def main():
     """Main function"""
@@ -194,7 +189,6 @@ Privacy Notice:
         console.print("\n[yellow]Please check the logs for more details.[/yellow]\n")
         logger.complete()  # Flush all logs
         sys.exit(1)
-
 
 if __name__ == "__main__":
     main()
